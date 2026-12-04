@@ -19,8 +19,6 @@ Bayesian optimization searches for LNN configurations with large identified regi
 
 This release contains the experimental notebooks and technical supplement accompanying the paper. The paper and supplement describe the theoretical statements, experimental settings, and reported results. The notebooks provide implementations for studying and extending the approach.
 
-Dependency imports have been checked, but complete notebook runs have not been revalidated for this release.
-
 ## Repository contents
 
 ```text
@@ -41,7 +39,7 @@ Dependency imports have been checked, but complete notebook runs have not been r
 └── 8503_Architecture_Constrained__Technical Supplement.pdf
 ```
 
-The supplement contains proofs, implementation details, additional experiments, and ablation studies. Standalone figure exports, when included alongside these files, are not required to run the notebooks.
+The supplement contains proofs, implementation details, additional experiments, and ablation studies. 
 
 ## Benchmarks
 
@@ -87,21 +85,6 @@ python -m pip install \
 
 On Windows, activate the environment with `.venv\Scripts\activate` instead. The package list is a starting environment, not a fully locked or end-to-end validated reproducibility specification. The `bayesian-optimization` pin preserves the `bayes_opt.util.Colours` import used by several notebooks; compatibility with newer APIs has not been established.
 
-## Running an experiment
-
-Start with the known-dynamics Van der Pol notebook:
-
-```bash
-cd AAAI_Code
-python -m notebook VDP_case1.ipynb
-```
-
-1. Select the Python kernel from the environment above.
-2. Start a fresh kernel and execute the notebook from top to bottom. Each notebook is a separate experiment; it does not depend on another notebook's kernel state.
-3. Review the state domain, training budget, sampling density, and Bayesian optimization settings before running long cells.
-4. Inspect the printed diagnostics and plots. Saved figures are written relative to the notebook's working directory.
-
-The notebooks contain system definitions, model construction, training, and benchmark-specific diagnostics. Outputs vary by notebook and can include region estimates, trajectories, decrease-condition checks, and optimization logs. Some cells perform long training sweeps or large sampled evaluations; the nine-dimensional example includes a million-state evaluation.
 
 ## Citation
 
@@ -114,4 +97,4 @@ The notebooks contain system definitions, model construction, training, and benc
 
 ## Contact
 
-For questions about the paper or code, contact **Zhe Wu** at [zhewu@nus.edu.sg](mailto:zhewu@nus.edu.sg).
+For questions about the paper or code, contact **Ming Xiao** at [mingxiao@u.nus.edu](mailto:mingxiao@u.nus.edu).
